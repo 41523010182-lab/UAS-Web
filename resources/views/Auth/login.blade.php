@@ -326,6 +326,128 @@
         .modal-error.show {
             display: block;
         }
+
+        /* Responsive Design */
+        @media (max-width: 480px) {
+            body {
+                overflow: auto;
+            }
+            .phone-frame {
+                border: none;
+                border-radius: 0;
+                max-height: none;
+                height: auto;
+                min-height: 100vh;
+            }
+            .login-container {
+                padding: 30px 25px;
+            }
+            .panda-img {
+                width: 60px;
+                height: 60px;
+            }
+            .brand-name {
+                font-size: 20px;
+            }
+            .welcome-text {
+                font-size: 12px;
+            }
+            .modal-content {
+                border-radius: 20px 20px 0 0;
+                padding: 20px;
+            }
+        }
+
+        @media (min-width: 481px) and (max-width: 768px) {
+            .phone-frame {
+                max-width: 500px;
+                border-radius: 20px;
+            }
+            .login-container {
+                padding: 50px 45px;
+            }
+            .panda-img {
+                width: 90px;
+                height: 90px;
+            }
+            .brand-name {
+                font-size: 26px;
+            }
+            .welcome-text {
+                font-size: 15px;
+            }
+            .form-control,
+            .modal-input {
+                padding: 14px 15px 14px 50px;
+                font-size: 15px;
+            }
+            .btn-login,
+            .btn-reset {
+                padding: 15px;
+                font-size: 16px;
+            }
+            .modal-content {
+                max-width: 450px;
+                padding: 30px;
+            }
+        }
+
+        @media (min-width: 769px) {
+            body {
+                padding: 2rem;
+            }
+            .phone-frame {
+                max-width: 600px;
+                border-radius: 30px;
+                max-height: 900px;
+            }
+            .login-container {
+                padding: 60px 50px;
+            }
+            .logo-section {
+                margin-bottom: 40px;
+            }
+            .panda-img {
+                width: 100px;
+                height: 100px;
+            }
+            .brand-name {
+                font-size: 28px;
+            }
+            .welcome-text {
+                font-size: 16px;
+            }
+            .form-control,
+            .modal-input {
+                padding: 15px 15px 15px 55px;
+                font-size: 16px;
+            }
+            .input-wrapper i,
+            .modal-input-wrapper i {
+                font-size: 16px;
+                top: 15px;
+            }
+            .btn-login,
+            .btn-reset {
+                padding: 16px;
+                font-size: 17px;
+            }
+            .forgot-password,
+            .register-link {
+                font-size: 15px;
+            }
+            .modal-content {
+                max-width: 500px;
+                padding: 35px;
+                border-radius: 30px;
+            }
+            .modal-title {
+                font-size: 24px;
+            }
+            .modal-description {
+                font-size: 13px;
+            }
+        }
     </style>
 </head>
 <body>

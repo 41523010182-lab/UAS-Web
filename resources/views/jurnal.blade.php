@@ -372,202 +372,9 @@
 
         .content-grid {
             display: grid;
-            grid-template-columns: 420px 1fr;
+            grid-template-columns: 400px 1fr;
             gap: 40px;
             align-items: stretch;
-        }
-
-        /* Weekly View Layout */
-        .content-grid.weekly-view {
-            grid-template-columns: 420px 1fr;
-        }
-        .weekly-summary {
-            background: rgba(30, 30, 63, 0.8);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            border-radius: 15px;
-            padding: 25px;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
-            height: 100%;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .weekly-date {
-            text-align: center;
-            font-size: 12px;
-            color: rgba(255, 255, 255, 0.7);
-            margin-bottom: 25px;
-            font-weight: 400;
-        }
-
-        .weekly-stats {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 20px;
-        }
-
-        .weekly-stat {
-            display: flex;
-            align-items: flex-start;
-            gap: 10px;
-        }
-
-        .weekly-stat-icon {
-            font-size: 24px;
-            flex-shrink: 0;
-            margin-top: 2px;
-        }
-
-        .weekly-stat-content {
-            display: flex;
-            flex-direction: column;
-            gap: 3px;
-        }
-
-        .weekly-stat-label {
-            font-size: 9px;
-            color: rgba(255, 255, 255, 0.6);
-            line-height: 1.3;
-            font-weight: 400;
-        }
-
-        .weekly-stat-value {
-            font-size: 12px;
-            color: #ffffff;
-            font-weight: 600;
-            line-height: 1.2;
-        }
-
-        .weekly-user-section {
-            margin-bottom: 25px;
-            padding-bottom: 20px;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-        }
-
-        .weekly-user {
-            display: flex;
-            align-items: center;
-            gap: 15px;
-        }
-
-        .weekly-user-icon {
-            font-size: 32px;
-        }
-
-        .weekly-user-info {
-            display: flex;
-            flex-direction: column;
-            gap: 3px;
-        }
-
-        .weekly-user-label {
-            font-size: 11px;
-            color: rgba(255, 255, 255, 0.6);
-        }
-
-        .weekly-user-value {
-            font-size: 16px;
-            color: #ffffff;
-            font-weight: 600;
-        }
-
-        /* Monthly View */
-        .monthly-cards-container {
-            display: flex;
-            flex-direction: column;
-            gap: 20px;
-            justify-content: space-between;
-            height: 100%;
-        }
-
-        .monthly-card {
-            background: rgba(30, 30, 63, 0.8);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            border-radius: 15px;
-            padding: 25px;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
-            flex: 1;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .monthly-date {
-            text-align: center;
-            font-size: 13px;
-            color: rgba(255, 255, 255, 0.7);
-            margin-bottom: 20px;
-            font-weight: 400;
-        }
-
-        .monthly-user-section {
-            margin-bottom: 20px;
-            padding-bottom: 15px;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-        }
-
-        .monthly-user {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-
-        .monthly-user-icon {
-            font-size: 32px;
-        }
-
-        .monthly-user-info {
-            display: flex;
-            flex-direction: column;
-            gap: 3px;
-        }
-
-        .monthly-user-label {
-            font-size: 11px;
-            color: rgba(255, 255, 255, 0.6);
-        }
-
-        .monthly-user-value {
-            font-size: 16px;
-            color: #ffffff;
-            font-weight: 600;
-        }
-
-        .monthly-stats {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 15px;
-        }
-
-        .monthly-stat {
-            display: flex;
-            align-items: flex-start;
-            gap: 10px;
-        }
-
-        .monthly-stat-icon {
-            font-size: 24px;
-            flex-shrink: 0;
-            margin-top: 2px;
-        }
-
-        .monthly-stat-content {
-            display: flex;
-            flex-direction: column;
-            gap: 3px;
-        }
-
-        .monthly-stat-label {
-            font-size: 9px;
-            color: rgba(255, 255, 255, 0.6);
-            line-height: 1.3;
-            font-weight: 400;
-        }
-
-        .monthly-stat-value {
-            font-size: 12px;
-            color: #ffffff;
-            font-weight: 600;
-            line-height: 1.2;
         }
 
         /* Left Side - Cards */
@@ -632,6 +439,206 @@
         }
 
         .info-value {
+            font-size: 11px;
+            color: #ffffff;
+            font-weight: 600;
+            line-height: 1.2;
+        }
+
+        /* Weekly View */
+        .weekly-summary {
+            background: rgba(30, 30, 63, 0.8);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            height: auto;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .weekly-date {
+            text-align: center;
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 20px;
+            font-weight: 400;
+        }
+
+        .weekly-content {
+            display: grid;
+            grid-template-columns: auto 1fr;
+            gap: 20px;
+            align-items: start;
+        }
+
+        .weekly-user-section {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .weekly-user {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .weekly-user-icon {
+            font-size: 28px;
+        }
+
+        .weekly-user-info {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .weekly-user-label {
+            font-size: 10px;
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        .weekly-user-value {
+            font-size: 18px;
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        .weekly-stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .weekly-stat {
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+        }
+
+        .weekly-stat-icon {
+            font-size: 20px;
+            flex-shrink: 0;
+        }
+
+        .weekly-stat-content {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .weekly-stat-label {
+            font-size: 9px;
+            color: rgba(255, 255, 255, 0.6);
+            line-height: 1.3;
+            font-weight: 400;
+        }
+
+        .weekly-stat-value {
+            font-size: 11px;
+            color: #ffffff;
+            font-weight: 600;
+            line-height: 1.2;
+        }
+
+        /* Monthly View */
+        .monthly-cards-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            height: auto;
+        }
+
+        .monthly-card {
+            background: rgba(30, 30, 63, 0.8);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .monthly-date {
+            text-align: center;
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 15px;
+            font-weight: 400;
+        }
+
+        .monthly-content {
+            display: grid;
+            grid-template-columns: auto 1fr;
+            gap: 20px;
+            align-items: start;
+        }
+
+        .monthly-user-section {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .monthly-user {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .monthly-user-icon {
+            font-size: 28px;
+        }
+
+        .monthly-user-info {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .monthly-user-label {
+            font-size: 10px;
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        .monthly-user-value {
+            font-size: 18px;
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        .monthly-stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+
+        .monthly-stat {
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+        }
+
+        .monthly-stat-icon {
+            font-size: 20px;
+            flex-shrink: 0;
+        }
+
+        .monthly-stat-content {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .monthly-stat-label {
+            font-size: 9px;
+            color: rgba(255, 255, 255, 0.6);
+            line-height: 1.3;
+            font-weight: 400;
+        }
+
+        .monthly-stat-value {
             font-size: 11px;
             color: #ffffff;
             font-weight: 600;
@@ -711,20 +718,375 @@
             flex: 1;
         }
 
-        /* Responsive */
-        @media (max-width: 1024px) {
+        /* Responsive Design */
+        @media (max-width: 480px) {
+            .header {
+                padding: 12px 15px;
+            }
+            
+            .logo-text {
+                font-size: 18px;
+            }
+            
+            .logo-icon {
+                width: 32px;
+                height: 32px;
+            }
+            
+            .search-bar {
+                display: none;
+            }
+            
+            .user-avatar {
+                width: 35px;
+                height: 35px;
+                font-size: 14px;
+            }
+            
+            .user-name {
+                display: none;
+            }
+            
+            .container {
+                padding: 15px;
+            }
+            
+            .content-wrapper {
+                padding: 15px;
+            }
+            
             .content-grid {
                 grid-template-columns: 1fr;
+                gap: 15px;
+            }
+            
+            .sidebar {
+                width: 260px;
+            }
+
+            .page-title {
+                font-size: 20px;
+                margin-bottom: 15px;
+            }
+
+            .filter-dropdown {
+                margin-bottom: 15px;
+            }
+
+            .filter-select {
+                font-size: 13px;
+                padding: 8px 35px 8px 12px;
+                min-width: 100px;
+            }
+
+            /* Daily view cards */
+            .cards-container {
+                gap: 10px;
+            }
+
+            .journal-card {
+                padding: 12px 15px;
+            }
+
+            .card-date {
+                font-size: 10px;
+                margin-bottom: 12px;
+            }
+
+            .card-content {
+                grid-template-columns: 1fr;
+                gap: 10px;
+            }
+
+            .card-info {
+                gap: 6px;
+            }
+
+            .info-icon {
+                font-size: 18px;
+            }
+
+            .info-label {
+                font-size: 8px;
+            }
+
+            .info-value {
+                font-size: 10px;
+            }
+
+            /* Weekly view */
+            .weekly-summary {
+                padding: 15px;
+            }
+
+            .weekly-date {
+                font-size: 11px;
+                margin-bottom: 15px;
+            }
+
+            .weekly-content {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+
+            .weekly-user-icon {
+                font-size: 24px;
+            }
+
+            .weekly-user-label {
+                font-size: 9px;
+            }
+
+            .weekly-user-value {
+                font-size: 16px;
+            }
+
+            .weekly-stats {
+                grid-template-columns: 1fr;
+                gap: 12px;
+            }
+
+            .weekly-stat {
+                gap: 6px;
+            }
+
+            .weekly-stat-icon {
+                font-size: 18px;
+            }
+
+            .weekly-stat-label {
+                font-size: 8px;
+            }
+
+            .weekly-stat-value {
+                font-size: 10px;
+            }
+
+            /* Monthly view */
+            .monthly-cards-container {
+                gap: 12px;
+            }
+
+            .monthly-card {
+                padding: 15px;
+            }
+
+            .monthly-date {
+                font-size: 11px;
+                margin-bottom: 12px;
+            }
+
+            .monthly-content {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+
+            .monthly-user-icon {
+                font-size: 24px;
+            }
+
+            .monthly-user-label {
+                font-size: 9px;
+            }
+
+            .monthly-user-value {
+                font-size: 16px;
+            }
+
+            .monthly-stats {
+                grid-template-columns: 1fr;
+                gap: 10px;
+            }
+
+            .monthly-stat {
+                gap: 6px;
+            }
+
+            .monthly-stat-icon {
+                font-size: 18px;
+            }
+
+            .monthly-stat-label {
+                font-size: 8px;
+            }
+
+            .monthly-stat-value {
+                font-size: 10px;
+            }
+
+            /* Chart */
+            .chart-container {
+                padding: 15px;
+                height: auto;
+            }
+
+            .chart-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 10px;
+                margin-bottom: 15px;
+            }
+
+            .chart-title {
+                font-size: 16px;
+            }
+
+            .chart-date-select {
+                font-size: 11px;
+                padding: 6px 30px 6px 10px;
+            }
+
+            .chart-wrapper {
+                height: 250px;
             }
         }
 
-        @media (max-width: 768px) {
-            .search-bar input {
-                width: 200px;
+        @media (min-width: 481px) and (max-width: 768px) {
+            .header {
+                padding: 15px 20px;
             }
-
+            
+            .search-bar input {
+                width: 150px;
+                font-size: 13px;
+            }
+            
+            .content-wrapper {
+                padding: 20px;
+            }
+            
+            .content-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
             .container {
                 padding: 20px;
+            }
+
+            .page-title {
+                font-size: 22px;
+            }
+
+            /* Daily cards tablet */
+            .journal-card {
+                padding: 14px 18px;
+            }
+
+            .card-content {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 10px;
+            }
+
+            .info-icon {
+                font-size: 19px;
+            }
+
+            /* Weekly view tablet */
+            .weekly-summary {
+                padding: 18px;
+            }
+
+            .weekly-content {
+                grid-template-columns: 1fr;
+                gap: 18px;
+            }
+
+            .weekly-stats {
+                grid-template-columns: 1fr 1fr;
+                gap: 15px;
+            }
+
+            /* Monthly view tablet */
+            .monthly-card {
+                padding: 18px;
+            }
+
+            .monthly-content {
+                grid-template-columns: 1fr;
+                gap: 18px;
+            }
+
+            .monthly-stats {
+                grid-template-columns: 1fr 1fr;
+                gap: 12px;
+            }
+
+            /* Chart tablet */
+            .chart-container {
+                height: auto;
+                padding: 18px;
+            }
+
+            .chart-wrapper {
+                height: 300px;
+            }
+
+            .chart-title {
+                font-size: 17px;
+            }
+        }
+
+        @media (min-width: 769px) and (max-width: 1024px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+            
+            .search-bar input {
+                width: 180px;
+            }
+            
+            .container {
+                padding: 25px;
+            }
+
+            .page-title {
+                font-size: 24px;
+            }
+
+            /* Daily cards medium */
+            .card-content {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            /* Weekly view for medium screens */
+            .weekly-content {
+                grid-template-columns: auto 1fr;
+                gap: 20px;
+            }
+
+            .weekly-stats {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            /* Monthly view for medium screens */
+            .monthly-content {
+                grid-template-columns: auto 1fr;
+                gap: 20px;
+            }
+
+            .monthly-stats {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            /* Chart medium */
+            .chart-wrapper {
+                height: 350px;
+            }
+        }
+
+        @media (min-width: 1025px) {
+            .content-grid {
+                grid-template-columns: 400px 1fr;
+            }
+            
+            .search-bar input {
+                width: 250px;
+            }
+
+            .chart-wrapper {
+                height: 400px;
             }
         }
     </style>
@@ -822,7 +1184,7 @@
                     
                     <div class="card-content">
                         <div class="card-info">
-                            <div class="info-icon">�</div>
+                            <div class="info-icon">😃</div>
                             <div class="info-content">
                                 <div class="info-label">User</div>
                                 <div class="info-value">{{ $record['user_count'] }}</div>
@@ -832,7 +1194,7 @@
                         <div class="card-info">
                             <div class="info-icon">🌸</div>
                             <div class="info-content">
-                                <div class="info-label">Avarage Durasi<br>tidur</div>
+                                <div class="info-label">Average Durasi<br>Tidur</div>
                                 <div class="info-value">{{ $record['avg_duration'] }}</div>
                             </div>
                         </div>
@@ -840,7 +1202,7 @@
                         <div class="card-info">
                             <div class="info-icon">⭐</div>
                             <div class="info-content">
-                                <div class="info-label">Avarage Waktu<br>tidur</div>
+                                <div class="info-label">Average Waktu<br>Tidur</div>
                                 <div class="info-value">{{ $record['avg_waktu'] }}</div>
                             </div>
                         </div>
@@ -849,51 +1211,104 @@
                 @endforeach
             </div>
 
+            <!-- Weekly View: Summary Card -->
+            <div class="weekly-summary" id="weeklySummary" style="display: none;">
+                <div class="weekly-date">1 Juni - 7 Juni 2023</div>
+                
+                <div class="weekly-content">
+                    <div class="weekly-user-section">
+                        <div class="weekly-user">
+                            <div class="weekly-user-icon">😃</div>
+                            <div class="weekly-user-info">
+                                <div class="weekly-user-label">User</div>
+                                <div class="weekly-user-value">4000</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="weekly-stats">
+                        <div class="weekly-stat">
+                            <div class="weekly-stat-icon">🌸</div>
+                            <div class="weekly-stat-content">
+                                <div class="weekly-stat-label">Average<br>Durasi Tidur</div>
+                                <div class="weekly-stat-value">8 jam 2 menit</div>
+                            </div>
+                        </div>
+
+                        <div class="weekly-stat">
+                            <div class="weekly-stat-icon">⭐</div>
+                            <div class="weekly-stat-content">
+                                <div class="weekly-stat-label">Total<br>Durasi Tidur</div>
+                                <div class="weekly-stat-value">60 jam 51 menit</div>
+                            </div>
+                        </div>
+
+                        <div class="weekly-stat">
+                            <div class="weekly-stat-icon">🌙</div>
+                            <div class="weekly-stat-content">
+                                <div class="weekly-stat-label">Average<br>Mulai Tidur</div>
+                                <div class="weekly-stat-value">21:08</div>
+                            </div>
+                        </div>
+
+                        <div class="weekly-stat">
+                            <div class="weekly-stat-icon">😴</div>
+                            <div class="weekly-stat-content">
+                                <div class="weekly-stat-label">Average<br>Bangun Tidur</div>
+                                <div class="weekly-stat-value">06:30</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
             <!-- Monthly View: Monthly Cards -->
             <div class="monthly-cards-container" id="monthlyCards" style="display: none;">
                 <div class="monthly-card">
                     <div class="monthly-date">Juni 2023</div>
                     
-                    <div class="monthly-user-section">
-                        <div class="monthly-user">
-                            <div class="monthly-user-icon">😃</div>
-                            <div class="monthly-user-info">
-                                <div class="monthly-user-label">User</div>
-                                <div class="monthly-user-value">5000</div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="monthly-stats">
-                        <div class="monthly-stat">
-                            <div class="monthly-stat-icon">🌸</div>
-                            <div class="monthly-stat-content">
-                                <div class="monthly-stat-label">Average<br>Durasi Tidur</div>
-                                <div class="monthly-stat-value">8 jam 2 menit</div>
+                    <div class="monthly-content">
+                        <div class="monthly-user-section">
+                            <div class="monthly-user">
+                                <div class="monthly-user-icon">😃</div>
+                                <div class="monthly-user-info">
+                                    <div class="monthly-user-label">User</div>
+                                    <div class="monthly-user-value">5000</div>
+                                </div>
                             </div>
                         </div>
 
-                        <div class="monthly-stat">
-                            <div class="monthly-stat-icon">⭐</div>
-                            <div class="monthly-stat-content">
-                                <div class="monthly-stat-label">Total<br>Durasi Tidur</div>
-                                <div class="monthly-stat-value">60 jam 51 menit</div>
+                        <div class="monthly-stats">
+                            <div class="monthly-stat">
+                                <div class="monthly-stat-icon">🌸</div>
+                                <div class="monthly-stat-content">
+                                    <div class="monthly-stat-label">Average<br>Durasi Tidur</div>
+                                    <div class="monthly-stat-value">8 jam 2 menit</div>
+                                </div>
                             </div>
-                        </div>
 
-                        <div class="monthly-stat">
-                            <div class="monthly-stat-icon">🌙</div>
-                            <div class="monthly-stat-content">
-                                <div class="monthly-stat-label">Average<br>Mulai Tidur</div>
-                                <div class="monthly-stat-value">21:58</div>
+                            <div class="monthly-stat">
+                                <div class="monthly-stat-icon">⭐</div>
+                                <div class="monthly-stat-content">
+                                    <div class="monthly-stat-label">Total<br>Durasi Tidur</div>
+                                    <div class="monthly-stat-value">60 jam 51 menit</div>
+                                </div>
                             </div>
-                        </div>
 
-                        <div class="monthly-stat">
-                            <div class="monthly-stat-icon">😴</div>
-                            <div class="monthly-stat-content">
-                                <div class="monthly-stat-label">Average<br>Bangun Tidur</div>
-                                <div class="monthly-stat-value">07:10</div>
+                            <div class="monthly-stat">
+                                <div class="monthly-stat-icon">🌙</div>
+                                <div class="monthly-stat-content">
+                                    <div class="monthly-stat-label">Average<br>Mulai Tidur</div>
+                                    <div class="monthly-stat-value">21:58</div>
+                                </div>
+                            </div>
+
+                            <div class="monthly-stat">
+                                <div class="monthly-stat-icon">😴</div>
+                                <div class="monthly-stat-content">
+                                    <div class="monthly-stat-label">Average<br>Bangun Tidur</div>
+                                    <div class="monthly-stat-value">07:10</div>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -902,96 +1317,49 @@
                 <div class="monthly-card">
                     <div class="monthly-date">Mei 2023</div>
                     
-                    <div class="monthly-user-section">
-                        <div class="monthly-user">
-                            <div class="monthly-user-icon">😃</div>
-                            <div class="monthly-user-info">
-                                <div class="monthly-user-label">User</div>
-                                <div class="monthly-user-value">8000</div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="monthly-stats">
-                        <div class="monthly-stat">
-                            <div class="monthly-stat-icon">🌸</div>
-                            <div class="monthly-stat-content">
-                                <div class="monthly-stat-label">Average<br>Durasi Tidur</div>
-                                <div class="monthly-stat-value">7 jam 35 menit</div>
+                    <div class="monthly-content">
+                        <div class="monthly-user-section">
+                            <div class="monthly-user">
+                                <div class="monthly-user-icon">😃</div>
+                                <div class="monthly-user-info">
+                                    <div class="monthly-user-label">User</div>
+                                    <div class="monthly-user-value">8000</div>
+                                </div>
                             </div>
                         </div>
 
-                        <div class="monthly-stat">
-                            <div class="monthly-stat-icon">⭐</div>
-                            <div class="monthly-stat-content">
-                                <div class="monthly-stat-label">Total<br>Durasi Tidur</div>
-                                <div class="monthly-stat-value">60 jam 18 menit</div>
+                        <div class="monthly-stats">
+                            <div class="monthly-stat">
+                                <div class="monthly-stat-icon">🌸</div>
+                                <div class="monthly-stat-content">
+                                    <div class="monthly-stat-label">Average<br>Durasi Tidur</div>
+                                    <div class="monthly-stat-value">7 jam 35 menit</div>
+                                </div>
                             </div>
-                        </div>
 
-                        <div class="monthly-stat">
-                            <div class="monthly-stat-icon">🌙</div>
-                            <div class="monthly-stat-content">
-                                <div class="monthly-stat-label">Average<br>Mulai Tidur</div>
-                                <div class="monthly-stat-value">22:42</div>
+                            <div class="monthly-stat">
+                                <div class="monthly-stat-icon">⭐</div>
+                                <div class="monthly-stat-content">
+                                    <div class="monthly-stat-label">Total<br>Durasi Tidur</div>
+                                    <div class="monthly-stat-value">63 jam 18 menit</div>
+                                </div>
                             </div>
-                        </div>
 
-                        <div class="monthly-stat">
-                            <div class="monthly-stat-icon">😴</div>
-                            <div class="monthly-stat-content">
-                                <div class="monthly-stat-label">Average<br>Bangun Tidur</div>
-                                <div class="monthly-stat-value">06:50</div>
+                            <div class="monthly-stat">
+                                <div class="monthly-stat-icon">🌙</div>
+                                <div class="monthly-stat-content">
+                                    <div class="monthly-stat-label">Average<br>Mulai Tidur</div>
+                                    <div class="monthly-stat-value">22:48</div>
+                                </div>
                             </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
 
-            <!-- Weekly View: Summary Card -->
-            <div class="weekly-summary" id="weeklySummary" style="display: none;">
-                <div class="weekly-date">1 Juni - 7 Juni 2023</div>
-                
-                <div class="weekly-user-section">
-                    <div class="weekly-user">
-                        <div class="weekly-user-icon">😃</div>
-                        <div class="weekly-user-info">
-                            <div class="weekly-user-label">User</div>
-                            <div class="weekly-user-value">4000</div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="weekly-stats">
-                    <div class="weekly-stat">
-                        <div class="weekly-stat-icon">🌸</div>
-                        <div class="weekly-stat-content">
-                            <div class="weekly-stat-label">Average<br>Durasi Tidur</div>
-                            <div class="weekly-stat-value">8 jam 2 menit</div>
-                        </div>
-                    </div>
-
-                    <div class="weekly-stat">
-                        <div class="weekly-stat-icon">⭐</div>
-                        <div class="weekly-stat-content">
-                            <div class="weekly-stat-label">Total<br>Durasi Tidur</div>
-                            <div class="weekly-stat-value">60 jam 51 menit</div>
-                        </div>
-                    </div>
-
-                    <div class="weekly-stat">
-                        <div class="weekly-stat-icon">🌙</div>
-                        <div class="weekly-stat-content">
-                            <div class="weekly-stat-label">Average<br>Mulai Tidur</div>
-                            <div class="weekly-stat-value">21:08</div>
-                        </div>
-                    </div>
-
-                    <div class="weekly-stat">
-                        <div class="weekly-stat-icon">😴</div>
-                        <div class="weekly-stat-content">
-                            <div class="weekly-stat-label">Average<br>Bangun Tidur</div>
-                            <div class="weekly-stat-value">06:30</div>
+                            <div class="monthly-stat">
+                                <div class="monthly-stat-icon">😴</div>
+                                <div class="monthly-stat-content">
+                                    <div class="monthly-stat-label">Average<br>Bangun Tidur</div>
+                                    <div class="monthly-stat-value">06:40</div>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -1038,12 +1406,12 @@
             
             // Show selected view and update chart date dropdown
             if (view === 'weekly') {
-                weeklySummary.style.display = 'flex';
+                weeklySummary.style.display = 'block';
                 updateChart('weekly');
                 // Update chart date dropdown for weekly view
                 chartDateSelect.innerHTML = '<option>1 Juni - 7 Juni 2023</option>';
             } else if (view === 'monthly') {
-                monthlyCards.style.display = 'flex';
+                monthlyCards.style.display = 'grid';
                 updateChart('monthly');
                 // Update chart date dropdown for monthly view
                 chartDateSelect.innerHTML = `
@@ -1051,7 +1419,7 @@
                     <option>Mei 2023</option>
                 `;
             } else {
-                dailyCards.style.display = 'flex';
+                dailyCards.style.display = 'grid';
                 updateChart('daily');
                 // Update chart date dropdown for daily view
                 chartDateSelect.innerHTML = `

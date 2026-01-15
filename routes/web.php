@@ -39,6 +39,8 @@ Route::get('/forgot-password', [ForgotPasswordController::class, 'showLinkReques
 Route::post('/forgot-password', [ForgotPasswordController::class, 'sendResetLinkEmail'])->name('password.email');
 Route::get('/verify-otp', [ForgotPasswordController::class, 'showVerifyForm'])->name('password.verify');
 Route::post('/verify-otp', [ForgotPasswordController::class, 'verifyOTP'])->name('password.verify.submit');
+Route::get('/reset-password', [ForgotPasswordController::class, 'showResetForm'])->name('password.reset');
+Route::post('/reset-password', [ForgotPasswordController::class, 'resetPassword'])->name('password.reset.submit');
 Route::get('/password-success', [ForgotPasswordController::class, 'showSuccessPage'])->name('password.success');
 
 // Register Routes (optional)

@@ -187,6 +187,102 @@
             font-weight: 600;
             word-break: break-all;
         }
+
+        /* Responsive Design */
+        @media (max-width: 480px) {
+            body {
+                overflow: auto;
+            }
+            .phone-frame {
+                border: none;
+                border-radius: 0;
+                max-height: none;
+                height: auto;
+                min-height: 100vh;
+            }
+            .verify-container {
+                padding: 30px 25px;
+            }
+            .panda-img {
+                width: 60px;
+                height: 60px;
+            }
+            .brand-name {
+                font-size: 20px;
+            }
+            .welcome-text {
+                font-size: 12px;
+            }
+        }
+
+        @media (min-width: 481px) and (max-width: 768px) {
+            .phone-frame {
+                max-width: 500px;
+                border-radius: 20px;
+            }
+            .verify-container {
+                padding: 50px 45px;
+            }
+            .panda-img {
+                width: 90px;
+                height: 90px;
+            }
+            .brand-name {
+                font-size: 26px;
+            }
+            .welcome-text {
+                font-size: 15px;
+            }
+            .form-control {
+                padding: 14px 15px;
+                font-size: 20px;
+            }
+            .btn-submit,
+            .btn-back {
+                padding: 15px;
+                font-size: 16px;
+            }
+        }
+
+        @media (min-width: 769px) {
+            body {
+                padding: 2rem;
+            }
+            .phone-frame {
+                max-width: 600px;
+                border-radius: 30px;
+                max-height: 900px;
+            }
+            .verify-container {
+                padding: 60px 50px;
+            }
+            .logo-section {
+                margin-bottom: 40px;
+            }
+            .panda-img {
+                width: 100px;
+                height: 100px;
+            }
+            .brand-name {
+                font-size: 28px;
+            }
+            .welcome-text {
+                font-size: 16px;
+            }
+            .form-control {
+                padding: 15px;
+                font-size: 22px;
+            }
+            .btn-submit,
+            .btn-back {
+                padding: 16px;
+                font-size: 17px;
+            }
+            .info-box {
+                font-size: 14px;
+                padding: 15px;
+            }
+        }
     </style>
 </head>
 <body>

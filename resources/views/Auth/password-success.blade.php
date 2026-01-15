@@ -98,6 +98,73 @@
             margin-bottom: 10px;
         }
 
+        /* Responsive Design */
+        @media (max-width: 480px) {
+            .success-container {
+                padding: 30px 25px;
+                margin: 15px;
+            }
+            .success-icon {
+                width: 80px;
+                height: 80px;
+            }
+            .success-icon i {
+                font-size: 40px;
+            }
+            .brand-name {
+                font-size: 20px;
+            }
+            .success-text {
+                font-size: 16px;
+            }
+            .info-text {
+                font-size: 13px;
+            }
+        }
+
+        @media (min-width: 481px) and (max-width: 768px) {
+            .success-container {
+                padding: 45px;
+                max-width: 550px;
+            }
+            .success-icon {
+                width: 110px;
+                height: 110px;
+            }
+            .success-icon i {
+                font-size: 55px;
+            }
+            .brand-name {
+                font-size: 26px;
+            }
+            .success-text {
+                font-size: 20px;
+            }
+        }
+
+        @media (min-width: 769px) {
+            .success-container {
+                padding: 50px;
+                max-width: 600px;
+            }
+            .success-icon {
+                width: 120px;
+                height: 120px;
+            }
+            .success-icon i {
+                font-size: 60px;
+            }
+            .brand-name {
+                font-size: 28px;
+            }
+            .success-text {
+                font-size: 22px;
+            }
+            .info-text {
+                font-size: 15px;
+            }
+        }
+
         .password-text {
             color: #ffffff;
             font-size: 20px;

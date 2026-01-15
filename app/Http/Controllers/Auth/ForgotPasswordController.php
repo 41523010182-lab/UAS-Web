@@ -86,15 +86,49 @@ class ForgotPasswordController extends Controller
                 ->withErrors(['otp' => 'OTP sudah kedaluwarsa']);
         }
 
-        // OTP valid → lanjut
+        // OTP valid → lanjut ke halaman reset password
+        // Hapus OTP setelah verifikasi berhasil
         $otpData->delete();
 
-        // Login user dan redirect ke dashboard
-        $user = User::where('email', $request->email)->first();
-        auth()->login($user);
+        // Redirect ke halaman reset password
+        return redirect()->route('password.reset')
+            ->with('email', $request->email)
+            ->with('success', 'OTP terverifikasi. Silakan buat password baru.');
+    }
 
-        return redirect()->route('dashboard')
-            ->with('success', 'Verifikasi OTP berhasil. Selamat datang!');
+    // Tampilkan halaman reset password
+    public function showResetForm()
+    {
+        $email = session('email');
+        
+        if (!$email) {
+            return redirect()->route('password.request')
+                ->withErrors(['email' => 'Silakan mulai dari awal proses reset password']);
+        }
+        
+        return view('auth.reset-password', compact('email'));
+    }
+
+    // Proses reset password
+    public function resetPassword(Request $request)
+    {
+        $request->validate([
+            'email' => 'required|email|exists:users,email',
+            'password' => 'required|min:8|confirmed',
+        ], [
+            'password.required' => 'Password wajib diisi',
+            'password.min' => 'Password minimal 8 karakter',
+            'password.confirmed' => 'Konfirmasi password tidak cocok',
+        ]);
+
+        // Update password
+        $user = User::where('email', $request->email)->first();
+        $user->hashed_password = bcrypt($request->password);
+        $user->save();
+
+        // Redirect ke login dengan pesan sukses
+        return redirect()->route('login')
+            ->with('success', 'Password berhasil diubah! Silakan login dengan password baru.');
     }
 
     public function showSuccessPage()

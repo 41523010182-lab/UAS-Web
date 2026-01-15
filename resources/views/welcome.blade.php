@@ -110,14 +110,94 @@
                 box-shadow: 0 6px 16px rgba(255, 255, 255, 0.3);
             }
 
-            @media (max-width: 375px) {
+            /* Responsive Design */
+            @media (max-width: 480px) {
+                body {
+                    overflow: auto;
+                }
                 .phone-frame {
                     border: none;
                     border-radius: 0;
-                    max-height: 100vh;
+                    max-height: none;
+                    height: auto;
+                    min-height: 100vh;
                 }
                 .container {
-                    padding: 1.5rem 1rem;
+                    padding: 2rem 1.5rem;
+                }
+                .logo-container {
+                    margin-bottom: 2rem;
+                }
+                .panda-icon {
+                    width: 80px;
+                }
+                .brand-name {
+                    font-size: 1.5rem;
+                }
+                .description {
+                    font-size: 0.813rem;
+                    margin-bottom: 8rem;
+                }
+                .button-container {
+                    max-width: 100%;
+                }
+            }
+
+            @media (min-width: 481px) and (max-width: 768px) {
+                .phone-frame {
+                    max-width: 500px;
+                    border-radius: 20px;
+                }
+                .container {
+                    padding: 3rem 2rem;
+                }
+                .panda-icon {
+                    width: 120px;
+                }
+                .brand-name {
+                    font-size: 2rem;
+                }
+                .description {
+                    font-size: 1rem;
+                    max-width: 400px;
+                }
+                .button-container {
+                    max-width: 350px;
+                }
+            }
+
+            @media (min-width: 769px) {
+                body {
+                    padding: 2rem;
+                }
+                .phone-frame {
+                    max-width: 600px;
+                    border-radius: 30px;
+                    max-height: 900px;
+                }
+                .container {
+                    padding: 4rem 3rem;
+                }
+                .logo-container {
+                    margin-bottom: 4rem;
+                }
+                .panda-icon {
+                    width: 140px;
+                }
+                .brand-name {
+                    font-size: 2.5rem;
+                }
+                .description {
+                    font-size: 1.125rem;
+                    max-width: 500px;
+                    margin-bottom: 12rem;
+                }
+                .button-container {
+                    max-width: 400px;
+                }
+                .button {
+                    padding: 1rem 2rem;
+                    font-size: 1.063rem;
                 }
             }
         </style>

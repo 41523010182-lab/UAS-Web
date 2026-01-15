@@ -165,6 +165,102 @@
             .is-invalid {
                 border-color: #ff6b6b !important;
             }
+
+            /* Responsive Design */
+            @media (max-width: 480px) {
+                body {
+                    overflow: auto;
+                }
+                .phone-frame {
+                    border: none;
+                    border-radius: 0;
+                    max-height: none;
+                    height: auto;
+                    min-height: 100vh;
+                }
+                .forgot-container {
+                    padding: 30px 25px;
+                }
+                .panda-icon {
+                    width: 70px;
+                    height: 70px;
+                }
+                .brand-name {
+                    font-size: 20px;
+                }
+                .welcome-text {
+                    font-size: 13px;
+                }
+            }
+
+            @media (min-width: 481px) and (max-width: 768px) {
+                .phone-frame {
+                    max-width: 500px;
+                    border-radius: 20px;
+                }
+                .forgot-container {
+                    padding: 50px 45px;
+                }
+                .panda-icon {
+                    width: 100px;
+                    height: 100px;
+                }
+                .brand-name {
+                    font-size: 28px;
+                }
+                .welcome-text {
+                    font-size: 16px;
+                }
+                .form-control {
+                    padding: 14px 15px 14px 50px;
+                    font-size: 15px;
+                }
+                .btn-submit,
+                .btn-back {
+                    padding: 15px;
+                    font-size: 16px;
+                }
+            }
+
+            @media (min-width: 769px) {
+                body {
+                    padding: 2rem;
+                }
+                .phone-frame {
+                    max-width: 600px;
+                    border-radius: 30px;
+                    max-height: 900px;
+                }
+                .forgot-container {
+                    padding: 60px 50px;
+                }
+                .logo-section {
+                    margin-bottom: 40px;
+                }
+                .panda-icon {
+                    width: 110px;
+                    height: 110px;
+                }
+                .brand-name {
+                    font-size: 30px;
+                }
+                .welcome-text {
+                    font-size: 17px;
+                }
+                .form-control {
+                    padding: 15px 15px 15px 55px;
+                    font-size: 16px;
+                }
+                .input-wrapper i {
+                    font-size: 16px;
+                    top: 15px;
+                }
+                .btn-submit,
+                .btn-back {
+                    padding: 16px;
+                    font-size: 17px;
+                }
+            }
         </style>
     </head>
     <body>
